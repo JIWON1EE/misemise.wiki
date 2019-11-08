@@ -44,3 +44,13 @@ def solution(v):
         answer.extend([i for i in y if y[i] == 1])
 
     return answer
+
+## To Learn
+
+**1. zip(*v)**
+* zip: 같은 위치에 있는 인자들을 모아서(zip) 튜플 형태로 반환
+* *는 sequence/collection을 언팩(unpack)
+
+**2. append vs extend**
+* append는 리스트 자체를 넣음
+* extend는 값을 넣음
