@@ -28,6 +28,8 @@ v |	result
 세 점이 [1, 1], [2, 2], [1, 2] 위치에 있을 때, [2, 1]에 점이 위치하면 직사각형이 됩니다.
 
 
+**코드**
+
 from collections import Counter
 
 def solution(v):
